@@ -94,7 +94,7 @@ The following coverage strategies were used:
 ## Author
 
 Hemanth Kumar M
-QA Tester (Manual)  
+Junior QA tester(manual)
 Aspiring Automation QA Engineer  
 
 ---
