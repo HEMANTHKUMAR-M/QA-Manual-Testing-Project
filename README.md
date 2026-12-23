@@ -93,8 +93,8 @@ The following coverage strategies were used:
 
 ## Author
 
-Ahmad Mirsanei  
-Junior QA Tester (Manual)  
+Hemanth Kumar m
+QA Tester (Manual)  
 Aspiring Automation QA Engineer  
 
 ---
